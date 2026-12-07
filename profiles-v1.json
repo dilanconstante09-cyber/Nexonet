@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": 2,
+  "version": 3,
   "profiles": [
     {
-      "id": "test-01",
-      "name": "NEXONET SINCRONIZADO",
-      "host": "vpn.example.test",
-      "port": 22,
+      "id": "ffdba591-db6d-421f-8d61-53dcf9c1475c",
+      "name": "movi",
+      "host": "af4.viofull.com",
+      "port": 443,
       "protocol": "SSH",
       "enabled": false,
       "hostKeySha256": ""
