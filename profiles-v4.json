@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 3,
+  "version": 4,
   "profiles": [
     {
       "id": "ffdba591-db6d-421f-8d61-53dcf9c1475c",
@@ -8,8 +8,8 @@
       "host": "af4.viofull.com",
       "port": 443,
       "protocol": "SSH",
-      "enabled": false,
-      "hostKeySha256": ""
+      "enabled": true,
+      "hostKeySha256": "SHA256:f528XXFNn\/GYfQ4QtgEJmSlAqrAttOQBiTI0QwAMr1E"
     }
   ]
 }
