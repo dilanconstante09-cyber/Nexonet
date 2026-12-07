@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "version": 3,
+  "profiles": [
+    {
+      "id": "bf9f247f-c7f4-4ab8-874f-91b3fcc3cc1b",
+      "name": "Ilimitado💥",
+      "host": "vpn.example.test",
+      "port": 22,
+      "protocol": "SSH",
+      "enabled": false
+    },
+    {
+      "id": "4c3a21cc-f432-41bd-81e6-2fa024e2d381",
+      "name": "nexomovi",
+      "host": "xd",
+      "port": 22,
+      "protocol": "SSH",
+      "enabled": false
+    }
+  ]
+}
