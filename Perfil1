@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "profiles": [
+    {
+      "id": "ffdba591-db6d-421f-8d61-53dcf9c1475c",
+      "name": "movi",
+      "host": "af4.viofull.com",
+      "port": 884,
+      "protocol": "SSH",
+      "enabled": false,
+      "hostKeySha256": ""
+    }
+  ]
+}
