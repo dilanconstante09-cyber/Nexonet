@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": 1,
+  "version": 2,
   "profiles": [
     {
       "id": "test-01",
-      "name": "NEXONET PRUEBA",
+      "name": "NEXONET SINCRONIZADO",
       "host": "vpn.example.test",
       "port": 22,
       "protocol": "SSH",
