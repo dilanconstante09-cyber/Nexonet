@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "profiles": [
+    {
+      "id": "test-01",
+      "name": "NEXONET PRUEBA",
+      "host": "vpn.example.test",
+      "port": 22,
+      "protocol": "SSH",
+      "enabled": false,
+      "hostKeySha256": ""
+    }
+  ]
+}
